@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs><clipPath id="c"><rect width="1200" height="300" rx="14"/></clipPath></defs>
+  <g clip-path="url(#c)">
+  <rect width="1200" height="300" fill="#0f1b24"/>
+  <circle cx="1010" cy="150" r="40" fill="none" stroke="#9fb0bd" stroke-opacity="0.13" stroke-width="1"/>
+  <circle cx="1010" cy="150" r="85" fill="none" stroke="#9fb0bd" stroke-opacity="0.13" stroke-width="1"/>
+  <circle cx="1010" cy="150" r="130" fill="none" stroke="#9fb0bd" stroke-opacity="0.13" stroke-width="1"/>
+  <circle cx="1010" cy="150" r="175" fill="none" stroke="#9fb0bd" stroke-opacity="0.13" stroke-width="1"/>
+  <path d="M1010,150 Q1078.1,155.7 1146.4,142.8" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M1010,150 Q1098.6,162.8 1182.7,196.8" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M1010,150 Q1095.5,170.6 1149.7,256.8" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M1010,150 Q1054.9,195.3 1061.2,267.0" fill="none" stroke="#f5b14c" stroke-opacity="0.95" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M1010,150 Q1047.3,248.7 1014.8,360.9" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M1010,150 Q948.2,221.5 952.4,330.0" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M1010,150 Q932.7,176.8 891.6,263.0" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M1010,150 Q929.3,220.5 824.8,258.2" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M1010,150 Q946.1,168.3 877.8,164.2" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M1010,150 Q950.8,112.8 886.4,84.5" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M1010,150 Q958.1,88.5 901.0,31.5" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M1010,150 Q965.1,105.4 946.7,40.4" fill="none" stroke="#f5b14c" stroke-opacity="0.95" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M1010,150 Q1000.6,67.0 1019.0,-16.8" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M1010,150 Q1030.0,67.5 1079.0,-5.2" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M1010,150 Q1069.1,71.2 1161.0,23.6" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M1010,150 Q1098.8,147.1 1175.7,85.7" fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="1010" cy="150" r="4" fill="#f2f5f7"/>
+  <rect width="760" height="300" fill="#0f1b24" fill-opacity="0.55"/>
+  </g>
+  <text x="64" y="118" font-size="50" font-weight="700" fill="#f2f5f7" letter-spacing="-0.5">Asiman Ismayilova</text>
+  <text x="66" y="160" font-size="21" fill="#f2f5f7" fill-opacity="0.9">Machine learning · evaluation · ML for science and health</text>
+  <rect x="66" y="190" width="44" height="3" rx="1.5" fill="#2dd4bf"/>
+  <text x="66" y="228" font-size="16" fill="#9fb0bd">BSc Computer Science · UFAZ × Université de Strasbourg · Baku</text>
+</svg>
