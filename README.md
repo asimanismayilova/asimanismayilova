@@ -40,7 +40,7 @@ Statistical validation of a neural-network detector simulator against full simul
 
 <table>
 <tr><td><b>CERN Summer Student</b></td><td>Non-Member State programme, LHCb · selected from 10,000+ applicants</td><td align="right">2026</td></tr>
-<tr><td><b>Azercell Bursary</b></td><td>national bursary programme · one of 15 recipients</td><td align="right">2026</td></tr>
+<tr><td><b>Azercell Bursary</b></td><td>Azercell Telecom · one of 15 recipients</td><td align="right">2026</td></tr>
 <tr><td><b>Quantum Materials Hackathon</b></td><td>CERN IdeaSquare · UNITAR × CERN Open Quantum Institute · <a href="https://gitlab.com/oqi-quantum-materials-hackathon-2026/challenge-1-fhnw">project ↗</a></td><td align="right">2026</td></tr>
 <tr><td><b>🥇 1st place</b> · AI & ML Applications Hackathon</td><td>UFAZ × IDDA × ASOIU · team lead · 22 teams · <a href="https://ufaz.az/en/news/advanced-ai-and-machine-learning-applications-hackathon-held-for-asoiu-and-ufaz-students">news ↗</a></td><td align="right">2025</td></tr>
 <tr><td><b>🥇 1st place</b> · IDDA Hackathon 1 (fintech)</td><td>IDDA × Tenity · technical lead · entry to IDDA Incubation · <a href="https://ufaz.az/en/news/ufazs-nexora-team-won-first-place-at-the-idda-hackathon">news ↗</a></td><td align="right">2025</td></tr>
