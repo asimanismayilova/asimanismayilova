@@ -3,7 +3,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/asiman-ismayilova"><img height="20" alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin"></a>&nbsp;
   <a href="mailto:a.ismayilova1@ufaz.az"><img alt="Email" src="https://img.shields.io/badge/email-a.ismayilova1%40ufaz.az-1f2a33?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cmVjdCB4PSIzIiB5PSI1IiB3aWR0aD0iMTgiIGhlaWdodD0iMTQiIHJ4PSIyIi8%2BPHBhdGggZD0iTTMgN2w5IDYgOS02Ii8%2BPC9zdmc%2B"></a>
-  <a href="https://asiman-ismayilova.github.io"><img alt="Paper notes" src="https://img.shields.io/badge/blog-paper_notes-1f2a33?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNNCAyMGg0TDE5IDlsLTQtNEw0IDE2eiIvPjxwYXRoIGQ9Ik0xMyA3bDQgNCIvPjwvc3ZnPg%3D%3D"></a>
   <a href="https://repository.cern/records/5mz0x-zjz79"><img alt="CERN report" src="https://img.shields.io/badge/CERN-LHCb_report-1f2a33?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxLjYiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iMTAiIHJ5PSI0Ii8%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iMTIiIHJ4PSIxMCIgcnk9IjQiIHRyYW5zZm9ybT0icm90YXRlKDYwIDEyIDEyKSIvPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjEyIiByeD0iMTAiIHJ5PSI0IiB0cmFuc2Zvcm09InJvdGF0ZSgxMjAgMTIgMTIpIi8%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMS42IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg%3D%3D"></a>
 </p>
 
@@ -40,12 +39,13 @@ Statistical validation of a neural-network detector simulator against full simul
 
 <table>
 <tr><td><b>CERN Summer Student</b></td><td>Non-Member State programme, LHCb · selected from 10,000+ applicants</td><td align="right">2026</td></tr>
-<tr><td><b>Azercell Bursary</b></td><td>Azercell Telecom · one of 15 recipients</td><td align="right">2026</td></tr>
+<tr><td><b>Azercell Bursary</b></td><td>Azercell Telecom · one of 15 recipients, selected from 1,460+ applicants</td><td align="right">2026</td></tr>
 <tr><td><b>Quantum Materials Hackathon</b></td><td>CERN IdeaSquare · UNITAR × CERN Open Quantum Institute · <a href="https://gitlab.com/oqi-quantum-materials-hackathon-2026/challenge-1-fhnw">project ↗</a></td><td align="right">2026</td></tr>
 <tr><td><b>🥇 1st place</b> · AI & ML Applications Hackathon</td><td>UFAZ × IDDA × ASOIU · team lead · 22 teams · <a href="https://ufaz.az/en/news/advanced-ai-and-machine-learning-applications-hackathon-held-for-asoiu-and-ufaz-students">news ↗</a></td><td align="right">2025</td></tr>
 <tr><td><b>🥇 1st place</b> · IDDA Hackathon 1 (fintech)</td><td>IDDA × Tenity · technical lead · entry to IDDA Incubation · <a href="https://ufaz.az/en/news/ufazs-nexora-team-won-first-place-at-the-idda-hackathon">news ↗</a></td><td align="right">2025</td></tr>
 <tr><td><b>Finalist</b> · PASHA Hackathon 5.0</td><td>PASHA Holding × Tenity · 40+ teams · <a href="https://tenity.com/stories/building-the-future-together-wrapping-up-pasha-hackathon-5-0">event ↗</a></td><td align="right">2025</td></tr>
 <tr><td><b>Khanlarov Excellence Scholarship</b></td><td>UFAZ · ranked 1st in the Computer Science cohort (2023/24)</td><td align="right">2025</td></tr>
+<tr><td><b>Université de Strasbourg Summer School</b></td><td>selected on academic merit · one of 7 Computer Science students</td><td align="right">2025</td></tr>
 </table>
 
 ### 🧰 Toolbox
