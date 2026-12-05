@@ -50,6 +50,12 @@ Statistical validation of a neural-network detector simulator against full simul
 
 ### 🧰 Toolbox
 
-<img height="40" alt="Python, PyTorch, scikit-learn, PostgreSQL, C++, Java, Docker, Git, Linux, LaTeX" src="https://skillicons.dev/icons?i=py,pytorch,sklearn,postgres,cpp,java,docker,git,linux,latex">
+<table>
+<tr><td><b>ML & statistics</b></td><td><img height="20" align="absmiddle" alt="Python, scikit-learn, PyTorch" src="https://skillicons.dev/icons?i=py,sklearn,pytorch">&nbsp; XGBoost · SHAP · DiCE · calibration · bootstrap and DeLong tests</td></tr>
+<tr><td><b>LLMs</b></td><td>open-weight models run locally with Ollama (Llama 3.1, Mistral, Phi-4) · LLM-as-judge evaluation</td></tr>
+<tr><td><b>Data</b></td><td><img height="20" align="absmiddle" alt="PostgreSQL" src="https://skillicons.dev/icons?i=postgres">&nbsp; SQL · pandas · NumPy · clinical EHR data (MIMIC-IV, eICU)</td></tr>
+<tr><td><b>Physics data</b></td><td>ROOT · RapidSim · hep_ml reweighting</td></tr>
+<tr><td><b>Engineering</b></td><td><img height="20" align="absmiddle" alt="C++, Java, Docker, GitHub Actions, Git, Linux, LaTeX" src="https://skillicons.dev/icons?i=cpp,java,docker,githubactions,git,linux,latex">&nbsp; Flask · Spring Boot · CI/CD</td></tr>
+</table>
 
 <sub>Also: Junior AI Product Owner (part-time) at the National Artificial Intelligence Center, Baku, working on e-qanun.ai, a national AI legal assistant.</sub>
