@@ -45,7 +45,7 @@ Statistical validation of a neural-network detector simulator against full simul
 <tr><td><b>🥇 1st place</b> · AI & ML Applications Hackathon</td><td>UFAZ × IDDA × ASOIU · team lead · 22 teams · <a href="https://ufaz.az/en/news/advanced-ai-and-machine-learning-applications-hackathon-held-for-asoiu-and-ufaz-students">news ↗</a></td><td align="right">2025</td></tr>
 <tr><td><b>🥇 1st place</b> · IDDA Hackathon 1 (fintech)</td><td>IDDA × Tenity · technical lead · entry to IDDA Incubation · <a href="https://ufaz.az/en/news/ufazs-nexora-team-won-first-place-at-the-idda-hackathon">news ↗</a></td><td align="right">2025</td></tr>
 <tr><td><b>Finalist</b> · PASHA Hackathon 5.0</td><td>PASHA Holding × Tenity · 40+ teams · <a href="https://tenity.com/stories/building-the-future-together-wrapping-up-pasha-hackathon-5-0">event ↗</a></td><td align="right">2025</td></tr>
-<tr><td><b>Khanlarov Excellence Scholarship</b></td><td>UFAZ · academic achievement in 2024/25</td><td align="right">2025</td></tr>
+<tr><td><b>Khanlarov Excellence Scholarship</b></td><td>UFAZ · ranked 1st in the Computer Science cohort (2023/24)</td><td align="right">2025</td></tr>
 </table>
 
 ### 🧰 Toolbox
