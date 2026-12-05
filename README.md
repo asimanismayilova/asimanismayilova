@@ -58,4 +58,4 @@ Statistical validation of a neural-network detector simulator against full simul
 <tr><td><b>Engineering</b></td><td><img height="20" align="absmiddle" alt="C++, Java, Docker, GitHub Actions, Git, Linux, LaTeX" src="https://skillicons.dev/icons?i=cpp,java,docker,githubactions,git,linux,latex">&nbsp; Flask · Spring Boot · CI/CD</td></tr>
 </table>
 
-<sub>Also: Working  working on e-qanun.ai, a national AI legal assistant at the National Artificial Intelligence Center(NAIC), Baku.</sub>
+<sub>Also: Working on e-qanun.ai, a national AI legal assistant at the National Artificial Intelligence Center(NAIC), Baku.</sub>
